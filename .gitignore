@@ -49,6 +49,15 @@ yarn-error.log*
 .claude/skills/*
 !.claude/skills/self-assessment/
 !.claude/skills/lesson-quiz/
+!.claude/skills/optimize/
+!.claude/skills/pr/
+!.claude/skills/commit/
+!.claude/skills/push-all/
+!.claude/skills/generate-api-docs/
+!.claude/skills/doc-refactor/
+!.claude/skills/setup-ci-cd/
+!.claude/skills/unit-test-expand/
+!.claude/skills/code-review/
 blog-posts/
 
 # EPUB files in root directory
